@@ -1,0 +1,25 @@
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+
+**/mvnw
+**/mvnw.cmd
+
+**/target/
+
+.idea
+
+**/.gitignore
+
+# Sensitive config files containing credentials
+gulimall-third-party/src/main/resources/application.yml
+renren-fast/src/main/resources/application-prod.yml
+renren-fast/src/main/resources/application-test.yml
